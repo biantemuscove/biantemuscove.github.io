@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Biante Muscove - Data Analyst Portfolio</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:0;color:#1a1a1a;line-height:1.55;background:#f7f9fc}
+header{background:#0b4f8a;color:#fff;padding:48px 20px;text-align:center}
+header h1{margin:0 0 8px;font-size:2.4rem} header p{max-width:760px;margin:8px auto}
+main{max-width:1040px;margin:0 auto;padding:24px 18px 48px}
+.kpis,.tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:22px 0}
+.kpi,.card,.tool{background:#fff;border:1px solid #dbe4ef;border-radius:12px;padding:18px;text-align:center}
+.kpi b{display:block;font-size:1.9rem;color:#0b4f8a}.tool b{color:#0b4f8a;font-size:1.1rem}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:18px}
+.card{text-align:left}.card img{width:100%;height:190px;object-fit:cover;border-radius:8px;border:1px solid #e3e9f2}
+.card h3{margin:14px 0 6px}.btn{display:inline-block;background:#0b4f8a;color:#fff;padding:9px 14px;border-radius:8px;text-decoration:none;margin-top:10px}
+.tag{display:inline-block;background:#e8f1fa;color:#0b4f8a;padding:3px 9px;border-radius:999px;font-size:.82rem;font-weight:bold;margin:4px 4px 0 0}
+section{margin-top:38px} footer{text-align:center;color:#555;padding:28px}
+</style></head><body>
+<header>
+<h1>Biante Muscove</h1>
+<p><strong>Data Analyst</strong> focused on verified, decision-ready dashboards with Structured Query Language (SQL), dbt, and Power BI.</p>
+<p>I turn messy data into clear decisions. My capstone analyzed 81,652 U.S. electric vehicle charging stations in Google Sheets, rebuilt the model in dbt (data build tool) with DuckDB and Structured Query Language (SQL), and built a 4-page Power BI dashboard. Please reach out so we can connect.</p>
+<p>Pflugerville, Texas | <a style="color:#fff" href="https://github.com/biantemuscove">GitHub</a></p>
+</header>
+<main>
+<div class="kpis">
+<div class="kpi"><b>81,652</b>Stations</div><div class="kpi"><b>256,190</b>Ports</div>
+<div class="kpi"><b>3.14</b>Ports per station</div><div class="kpi"><b>100%</b>Public stations</div>
+</div>
+
+<section><h2>About Me</h2>
+<p>I build verified analytics projects that show the work, the checks, and the limitations, not just the headline number. My capstone is a real-world Electric Vehicle (EV) charging dataset, not a standard case study, with eight analyses, a tested dbt model, a Power BI dashboard, and a glossary database where every definition carries its source.</p>
+<p>Location: Pflugerville, Texas, United States. Open to data analyst roles where transferable skills, clear communication, and verified numbers matter.</p></section>
+
+<section><h2>My Tools</h2><div class="tools">
+<div class="tool"><b>Google Sheets</b><br>Cleaning, pivots, analysis</div>
+<div class="tool"><b>SQL</b><br>Structured Query Language</div>
+<div class="tool"><b>dbt + DuckDB</b><br>97 of 97 tests passed</div>
+<div class="tool"><b>Power BI</b><br>4-page dashboard</div>
+<div class="tool"><b>PowerPoint</b><br>20-slide presentation</div>
+<div class="tool"><b>GitHub</b><br>Portfolio and project files</div>
+</div></section>
+
+<section><h2>Professional Certificate</h2>
+<div class="card"><h3>Google Data Analytics Certificate</h3>
+<p>Through Merit America, September 2026. Capstone: U.S. EV Charging Infrastructure, Market Intelligence and Strategic Insights.</p></div></section>
+
+<section><h2>Portfolio Projects</h2>
+<p><span class="tag">All</span><span class="tag">Capstone</span><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">Google Sheets</span><span class="tag">Database</span></p>
+<div class="cards">
+<article class="card"><img src="executive-summary.png" alt="Executive summary slide">
+<span class="tag">Capstone Project</span><span class="tag">PowerPoint</span>
+<h3>U.S. EV Charging Infrastructure</h3>
+<p>Market Intelligence and Strategic Insights. California leads with 19,842 stations and 66,730 ports. Level 2 is 70.58% of ports, Direct Current (DC) Fast is 29.15%.</p>
+<a class="btn" href="ev-charging-presentation-2026-12-10.pptx">View Project, 20 Slides</a></article>
+
+<article class="card"><a href="powerbi-overview.png"><img src="powerbi-overview.png" alt="Power BI Overview page"></a>
+<span class="tag">Capstone Project</span><span class="tag">Power BI</span>
+<h3>Power BI Dashboard</h3>
+<p>Four pages: Overview, Geography, Data quality, and Glossary. Built from six dbt mart tables, fact_station_openings 81,652 rows, dim_station 81,652, dim_location 14,119, dim_date 11,688, yearly 29, dq_log 7. dbt build passed 97 of 97 tests. Click any image for full size.</p>
+<p><a href="powerbi-overview.png">Overview</a> | <a href="powerbi-geography.png">Geography</a> | <a href="powerbi-data-quality.png">Data quality</a> | <a href="powerbi-glossary.png">Glossary</a></p>
+<a href="powerbi-geography.png"><img src="powerbi-geography.png" alt="Power BI Geography page"></a>
+<a href="powerbi-data-quality.png"><img src="powerbi-data-quality.png" alt="Power BI Data quality page"></a>
+<a href="powerbi-glossary.png"><img src="powerbi-glossary.png" alt="Power BI Glossary page"></a>
+</article>
+
+<article class="card"><img src="analysis05-chart-horizontal-2026-12-10.png" alt="Top 10 EV charging networks chart">
+<span class="tag">Capstone Analysis</span><span class="tag">SQL</span>
+<h3>Competitive Network Analysis in SQL</h3>
+<p>ChargePoint Network is 46,761 stations, 60.98% of networked stations, 7.94 times Blink Network. Top 10 networks are 88.12% of networked stations. Non-Networked, 4,974, is excluded from that scope and would rank 3rd.</p>
+<a class="btn" href="ev-charging-glossary.sql">View Project, SQL</a></article>
+
+<article class="card"><span class="tag">Capstone Analysis</span><span class="tag">Google Sheets</span>
+<h3>Google Sheets Analysis</h3>
+<p>Eight analyses covering geography, capacity, station size, technology mix, network concentration, public access, facility types, and historical growth. Peak opening year was 2021, with 12,821 stations. 2026 is partial, 7,831 stations, January 1 through August 27, 2026.</p>
+<a class="btn" href="https://docs.google.com/spreadsheets/d/1iaJzr53q_fM6VyvM_owj5Y7ZbqsXBju5edvzLanVGmU/edit">View Project, Google Sheet</a></article>
+
+<article class="card"><img src="glossary-table.png" alt="Charging levels glossary table">
+<span class="tag">Database Project</span><span class="tag">SQL</span>
+<h3>Glossary Database, With Sources</h3>
+<p>22 rows: 3 charging levels, 4 connectors, 4 derived fields, and 11 networks. Every row carries its source, so a reader can check the definition and the count.</p>
+<a class="btn" href="ev-charging-glossary.csv">View Project, Glossary CSV</a></article>
+</div></section>
+
+<section><h2>Key Findings</h2><ul>
+<li><strong>Geography:</strong> California, 19,842 stations (24.30%), 66,730 ports (26.05%), more than 3 times New York on ports (21,421).</li>
+<li><strong>Capacity:</strong> Texas has more ports than Massachusetts, 12,589 vs 11,604, despite fewer stations, 3,782 vs 4,485.</li>
+<li><strong>Station size:</strong> Nevada 4.31, Oklahoma 4.05, New York 3.83 ports per station, vs 3.14 overall.</li>
+<li><strong>Access:</strong> All 81,652 stations are public. Public does not mean free, 24-hour, or unrestricted.</li>
+<li><strong>Facilities:</strong> Hotel is the top classified type, 3,468, but Facility Type is missing on 63,537 records, 77.81%.</li>
+</ul></section>
+
+<section><h2>Limitations, Stated Plainly</h2><ul>
+<li>Single snapshot, August 27, 2026. 2026 is a partial year, January 1 through August 27, 2026, data pulled September 10, 2026.</li>
+<li>Facility Type missing on 77.81% of records, the largest limitation.</li>
+<li>Station-record share is not revenue, utilization, power output, or uptime.</li>
+<li>Analysis 03 scope is 50 states plus Puerto Rico, District of Columbia excluded. Analysis 05 scope is networked stations, 76,678 of 81,652.</li>
+</ul></section>
+
+<section><h2>Let's Connect</h2>
+<p>Location: Pflugerville, Texas, United States<br>
+GitHub: <a href="https://github.com/biantemuscove">github.com/biantemuscove</a><br>
+Portfolio: <a href="https://biantemuscove.github.io/ev-charging-capstone/">biantemuscove.github.io/ev-charging-capstone</a></p>
+<p>Source: Alternative Fuels Data Center (AFDC) snapshot, August 27, 2026, data pulled September 10, 2026.</p></section>
+</main><footer>Biante Muscove, Data Analyst Portfolio</footer></body></html>
